@@ -18,7 +18,7 @@ recursive-include extra/systemd *
 recursive-include extra/zsh-completion *
 recursive-include examples *
 recursive-include requirements *.txt *.rst
-recursive-include celery/utils/static *.png
+recursive-include celery_hiver/utils/static *.png
 
 recursive-exclude docs/_build *
 recursive-exclude * __pycache__

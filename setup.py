@@ -5,7 +5,7 @@ import re
 
 import setuptools
 
-NAME = 'celery'
+NAME = 'celery_hiver'
 
 # -*- Extras -*-
 
@@ -135,7 +135,7 @@ def long_description():
 
 meta = parse_dist_meta()
 setuptools.setup(
-    name=NAME,
+    name='celery-hiver',
     packages=setuptools.find_packages(exclude=['t', 't.*']),
     version=meta['version'],
     description=meta['doc'],
@@ -153,7 +153,7 @@ setuptools.setup(
     include_package_data=True,
     entry_points={
         'console_scripts': [
-            'celery = celery.__main__:main',
+            'celery_hiver = celery_hiver.__main__:main',
         ]
     },
     project_urls={

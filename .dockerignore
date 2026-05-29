@@ -22,7 +22,7 @@ Documentation/
 .pydevproject
 .idea/
 .coverage
-celery/tests/cover/
+celery_hiver/tests/cover/
 .ve*
 cover/
 .vagrant/

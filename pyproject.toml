@@ -13,15 +13,15 @@ show_error_codes = true
 disallow_untyped_defs = true
 ignore_missing_imports = true
 files = [
-    "celery/__main__.py",
-    "celery/states.py",
-    "celery/signals.py",
-    "celery/fixups",
-    "celery/concurrency/thread.py",
-    "celery/security/certificate.py",
-    "celery/utils/text.py",
-    "celery/schedules.py",
-    "celery/apps/beat.py",
+    "celery_hiver/__main__.py",
+    "celery_hiver/states.py",
+    "celery_hiver/signals.py",
+    "celery_hiver/fixups",
+    "celery_hiver/concurrency/thread.py",
+    "celery_hiver/security/certificate.py",
+    "celery_hiver/utils/text.py",
+    "celery_hiver/schedules.py",
+    "celery_hiver/apps/beat.py",
 ]
 
 [tool.codespell]
@@ -31,8 +31,8 @@ skip = "./.*,docs/AUTHORS.txt,docs/history/*,docs/spelling_wordlist.txt,Changelo
 [tool.coverage.run]
 branch = true
 cover_pylib = false
-include = ["*celery/*"]
-omit = ["celery.tests.*"]
+include = ["*celery_hiver/*"]
+omit = ["celery_hiver.tests.*"]
 
 [tool.coverage.report]
 exclude_lines = [
@@ -44,12 +44,12 @@ omit = [
     "*/python?.?/*",
     "*/site-packages/*",
     "*/pypy/*",
-    "*/celery/bin/graph.py",
-    "*celery/bin/logtool.py",
-    "*celery/task/base.py",
-    "*celery/contrib/sphinx.py",
-    "*celery/concurrency/asynpool.py",
-    "*celery/utils/debug.py",
-    "*celery/contrib/testing/*",
-    "*celery/contrib/pytest.py"
+    "*/celery_hiver/bin/graph.py",
+    "*celery_hiver/bin/logtool.py",
+    "*celery_hiver/task/base.py",
+    "*celery_hiver/contrib/sphinx.py",
+    "*celery_hiver/concurrency/asynpool.py",
+    "*celery_hiver/utils/debug.py",
+    "*celery_hiver/contrib/testing/*",
+    "*celery_hiver/contrib/pytest.py"
 ]

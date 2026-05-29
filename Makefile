@@ -1,4 +1,4 @@
-PROJ=celery
+PROJ=celery_hiver
 PGPIDENT="Celery Security Team"
 PYTHON=python
 PYTEST=pytest
@@ -156,7 +156,7 @@ dist: readme contrib clean-dist build
 
 
 $(WORKER_GRAPH):
-	$(PYTHON) -m celery graph bootsteps | dot -Tpng -o $@
+	$(PYTHON) -m celery_hiver graph bootsteps | dot -Tpng -o $@
 
 clean-graph:
 	-rm -f $(WORKER_GRAPH)
